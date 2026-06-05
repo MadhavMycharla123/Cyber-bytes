@@ -1,0 +1,21 @@
+{
+  "name": "Madhav Cyber Bytes",
+  "short_name": "MCB",
+  "description": "Portfolio of Madhav Mycharla (M1481V): SOC Analyst & Ethical Hacker — projects, tools, certifications, and contact.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f1a",
+  "theme_color": "#0b0f1a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
